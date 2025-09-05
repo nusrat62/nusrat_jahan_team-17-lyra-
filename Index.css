@@ -1,73 +1,93 @@
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  font-family: Arial, Helvetica, sans-serif;
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #1f2a38;
+  line-height: 1.6;
 }
 
-body{
-  background:#fff;
-  color:#111;
+.navbar {
+  background-color: #1f2a38;
+  padding: 10px 0;
 }
 
-h1{
-  text-align:center;
-  margin:20px 0;
-  color:#2f7d3c;
+.navbar .menu a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
 }
 
-nav{
-  background:#2f7d3c;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  gap:30px;
-  padding:15px 0;
-}
-nav a{
-  color:#fff;
-  text-decoration:none;
-  font-size:1rem;
-}
-nav a:hover{
-  text-decoration:underline;
+.navbar .menu a:hover {
+  color: #f39c12;
 }
 
-div{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  width:90%;
-  max-width:1100px;
-  margin:50px auto;
-  flex-wrap:wrap;
+.home-container {
+  display: flex;
+  align-items: center;      
+  justify-content: space-between;
+  padding: 50px;
+  gap: 20px;
 }
 
-section h2{
-  font-size:2rem;
-  margin-bottom:15px;
-  color:#2f7d3c;
-}
-section p{
-  font-size:1rem;
-  color:#444;
-  line-height:1.5;
+.home-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
-section img{
-  width:300px;
-  max-width:100%;
-  border-radius:5px;
-  margin-left:20px;
+.home-text h2 {
+  font-size: 2em;
+  color: #1f2a38;
+  margin: 0;
 }
 
-footer{
-  background:#2f7d3c;
-  color:#fff;
-  text-align:center;
-  padding:15px 0;
-  margin-top:40px;
-  font-size:.9rem;
+.home-text p {
+  font-size: 1.1em;
+  color: #333;
+}
+
+.home-text button {
+  width: 150px;
+  padding: 10px 15px;
+  border: none;
+  background-color: #1f2a38;
+  color: #fff;
+  font-size: 1em;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-text button:hover {
+  background-color: #f39c12;
 }
 
 
+.home-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.home-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+
+footer {
+  background-color: #1f2a38;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+}
+
+footer .f {
+  margin: 5px 0;
+  font-size: 0.9em;
+}

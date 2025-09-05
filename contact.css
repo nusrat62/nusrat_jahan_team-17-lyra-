@@ -1,86 +1,78 @@
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  font-family: Arial, Helvetica, sans-serif;
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333;
 }
 
-body{
-  background:#fff;
-  color:#111;
-  line-height:1.6;
+.navbar {
+    background-color: #1f2a38;
+    padding: 15px;
 }
 
-h1{
-  text-align:center;
-  margin:20px 0;
-  color:#2f7d3c;
+.navbar .menu a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
 }
 
-nav{
-  background:#2f7d3c;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  gap:30px;
-  padding:15px 0;
-}
-nav a{
-  color:#fff;
-  text-decoration:none;
-  font-size:1rem;
-}
-nav a:hover{
-  text-decoration:underline;
+h1 {
+    text-align: center;
+    margin-top: 30px;
 }
 
-h2{
-  text-align:center;
-  font-size:2rem;
-  margin:30px 0 20px;
-  color:#2f7d3c;
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin: 40px;
+    flex-wrap: wrap; 
 }
 
-form{
-  width:90%;
-  max-width:500px;
-  margin:0 auto 40px;
-  padding:20px;
-  background:#f8f9fa;
-  border-radius:6px;
-  box-shadow:0 2px 6px rgba(0,0,0,0.08);
-  text-align:center;
-}
-form input[type="text"],
-form input[type="email"],
-form textarea{
-  width:100%;
-  padding:10px;
-  margin:10px 0;
-  border:1px solid #ccc;
-  border-radius:4px;
-  font-size:1rem;
-}
-form input[type="submit"]{
-  background:#2f7d3c;
-  color:#fff;
-  border:none;
-  padding:10px 20px;
-  margin-top:10px;
-  border-radius:4px;
-  font-size:1rem;
-  cursor:pointer;
-  transition:background 0.2s ease;
-}
-form input[type="submit"]:hover{
-  background:#256530;
+
+.contact-info {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    min-width: 250px;
 }
 
-footer{
-  background:#2f7d3c;
-  color:#fff;
-  text-align:center;
-  padding:15px 0;
-  margin-top:20px;
-  font-size:.9rem;
+
+.contact-form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    min-width: 250px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.contact-form input[type="submit"] {
+    background-color: #1f2a38;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form input[type="submit"]:hover {
+    background-color: #333;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1f2a38;
+    color: white;
 }
